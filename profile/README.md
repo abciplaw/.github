@@ -19,10 +19,10 @@
 
 | 대상 | 저장소 / 서비스 | 핵심 기능 | 보안·운영 방식 |
 |---|---|---|---|
-| **스타트업·개발팀** | **[abciplaw/startup-ip-skills](https://github.com/abciplaw/startup-ip-skills)** | 코드베이스 특허 포트폴리오 발굴(`/abciplaw:patent-portfolio`) + 선행상표 검색·키프리스 검색식(`/abciplaw:trademark-search`) | **실행 코드 0 · 네트워크 0** (Markdown/JSON 전용 · CI 자동검증) |
-| **변리사·IP팀·개발자** | **[abciplaw/kipo-guides-mcp](https://github.com/abciplaw/kipo-guides-mcp)** | 지식재산처(MOIP, 구 특허청 KIPO)·특허심판원 5대 영역 **45종 공식 심사기준·규정·로카르노 15판·니스 13판** 로컬 MCP 서버 & CLI | **공공누리 준수** (원문 미재배포 · 사용자 로컬 빌드 · 런타임 stdlib 전용) |
+| **스타트업·개발팀** | **[abciplaw/startup-ip-skills](https://github.com/abciplaw/startup-ip-skills)** | 코드베이스·R&D/IR 자료 특허 포트폴리오 발굴(`/abciplaw:patent-portfolio`, `v0.7.0`) + 선행상표 검색·키프리스 검색식(`/abciplaw:trademark-search`) | **실행 코드 0 · 네트워크 0** (Markdown/JSON 전용 · CI 자동검증) |
+| **변리사·IP팀·개발자** | **[abciplaw/kipo-guides-mcp](https://github.com/abciplaw/kipo-guides-mcp)** | 지식재산처(MOIP, 구 특허청 KIPO)·국가법령정보센터·특허심판원·문화체육관광부/한국저작권위원회 6대 영역 **58종 공식 심사기준·징수규칙·특허법 시행규칙/서식·로카르노·니스·생성형 AI 저작권 상담사례집/안내서** 로컬 MCP 서버 & CLI (`v1.3.0`) | **공공누리 준수** (원문 미재배포 · 사용자 로컬 빌드 · 런타임 stdlib 전용) |
 | **IP 실무자·연구자** | **[abciplaw/korean-ip-skills](https://github.com/abciplaw/korean-ip-skills)** | 근거 검증(`source-verification`) · 수정 범위 통제(`change-control`) 검수 완료 스킬 + 한국 특허 실무 설계 초안 아카이브 | Reviewed 2종 배포 · Draft 7종 `drafts/` 분리 |
-| **Claude·ChatGPT·Codex 사용자** | **[abcip.co.kr AI 커넥터 (원격 MCP)](https://abcip.co.kr/ai-connector?utm_source=github&utm_medium=org_profile&utm_campaign=abciplaw)** | 설치 없이 `https://abcip.co.kr/mcp` 연결로 사무소 정보·비용 원칙 확인 및 변리사 상담 접수 | Streamable HTTP · 로그인 없음 · 확인 메일 승인 후 접수 |
+| **Claude·ChatGPT·Codex 사용자** | **[abcip.co.kr AI 커넥터 (원격 MCP)](https://abcip.co.kr/ai-connector?utm_source=github&utm_medium=org_profile&utm_campaign=abciplaw)** | 설치 없이 `https://abcip.co.kr/mcp` 연결로 관납료·법정기한 계산, 실무 규정 해설집 9편 조회 및 변리사 상담 접수 | Streamable HTTP · 로그인 없음 · 공식 MCP Registry 등재(`kr.co.abcip/consultation`) |
 
 ---
 
@@ -40,9 +40,9 @@ Claude Code에서 세 줄이면 설치 없이 보안 보증(실행 코드 0줄) 
 - **가상 결과 예시**: [세정장비 약액관리 포트폴리오 요약 보기](https://github.com/abciplaw/startup-ip-skills/blob/main/examples/patent-portfolio/%EA%B0%80%EC%83%81%EC%98%88%EC%8B%9C_%EC%84%B8%EC%A0%95%EC%9E%A5%EB%B9%84%EC%95%BD%EC%95%A1%EA%B4%80%EB%A6%AC/patent-portfolio/00_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EC%9A%94%EC%95%BD.md)
 - **Codex · Gemini CLI · Antigravity 설치 안내**: [abciplaw/README.md](https://github.com/abciplaw/startup-ip-skills/blob/main/abciplaw/README.md)
 
-## 공식 원전 45종 조회: KIPO Guides MCP
+## 공식 원전 58종 조회: KIPO Guides MCP (`v1.3.0`)
 
-사설 블로그나 불확실한 기억 대신, 지식재산처·특허심판원의 5대 IP 영역(특허 18 · 디자인 10 · 상표 10 · 공통 6 · 심판 1) 공식 원전을 출처(조항·기준쪽·PDF 페이지)와 함께 조회합니다.
+사설 블로그나 불확실한 기억 대신, 지식재산처(MOIP)·국가법령정보센터·특허심판원 및 문화체육관광부·한국저작권위원회의 **6대 IP 영역(특허 20 · 디자인 11 · 상표 12 · 공통·수수료 9 · 심판 1 · 생성형 AI 저작권 5)** 공식 원전을 출처(조항·사례번호·기준쪽·PDF 페이지)와 함께 조회합니다.
 
 ```bash
 git clone https://github.com/abciplaw/kipo-guides-mcp.git
@@ -64,7 +64,7 @@ python -B kipo_guides.py download && python -B kipo_guides.py build
 **ABC IP LAW** is a Korean patent and trademark firm working with deep-tech companies in AI, software, and semiconductor equipment. We publish open AI-agent tools for Korean IP:
 
 - **[abciplaw/startup-ip-skills](https://github.com/abciplaw/startup-ip-skills)** — Zero-code, zero-network Patent Portfolio Discovery and Korean Trademark Pre-filing Search skills for engineering teams and founders.
-- **[abciplaw/kipo-guides-mcp](https://github.com/abciplaw/kipo-guides-mcp)** — Open-source local builder, CLI, and stdio MCP server for 45 official MOIP (formerly KIPO) & IPTAB regulations (KOGL-compliant, no redistributed PDFs).
+- **[abciplaw/kipo-guides-mcp](https://github.com/abciplaw/kipo-guides-mcp)** — Open-source local builder, CLI, and stdio MCP server for 58 official Korean IP & generative AI copyright guides across 6 domains by MOIP (formerly KIPO), `law.go.kr`, IPTAB, and MCST/KCC (KOGL-compliant, no redistributed PDFs).
 - **[abciplaw/korean-ip-skills](https://github.com/abciplaw/korean-ip-skills)** — Auditable safety/verification skills (`change-control`, `source-verification`) and isolated draft workflows.
 - **Remote AI Connector**: `https://abcip.co.kr/mcp` ([Guide](https://abcip.co.kr/ai-connector?utm_source=github&utm_medium=org_profile&utm_campaign=abciplaw)) · Private inquiries (public issues restricted to protect patent novelty): `abcip@abcip.co.kr`
 
